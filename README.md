@@ -50,6 +50,7 @@ I'm a versatile developer who thrives in both frontend and backend environments.
 
 ### 📚 Featured Projects
 
+
 Explore my repositories to see my work in action!
 
 ### 🤝 Let's Connect
